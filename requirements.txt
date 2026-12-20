@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+pyarrow>=12
+pyreadstat>=1.2     # reads the OECD PISA 2022 SPSS files
+pyreadr>=0.5        # reads the PISA 2012 .rda files
+pypdfium2>=4        # only for the released-item check
